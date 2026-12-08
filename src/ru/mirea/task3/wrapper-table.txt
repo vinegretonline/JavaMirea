@@ -1,0 +1,13 @@
+Method                        Boolean      Byte Character    Double     Float   Integer      Long     Short  isStatic
+byteValue                                     x                   x         x         x         x         x  false
+doubleValue                                   x                   x         x         x         x         x  false
+floatValue                                    x                   x         x         x         x         x  false
+intValue                                      x                   x         x         x         x         x  false
+longValue                                     x                   x         x         x         x         x  false
+shortValue                                    x                   x         x         x         x         x  false
+parseXxx                            x         x                   x         x         x         x         x  true
+parseXxx with radix                           x                                       x         x         x  true
+valueOf with radix                            x                                       x         x         x  true
+toString()                          x         x         x         x         x         x         x         x  false
+toString(primitive)                 x         x         x         x         x         x         x         x  true
+toString(primitive,radix)                                                             x         x            true
